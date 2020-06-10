@@ -38,9 +38,12 @@ https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/Documentation/pu
 ![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/Documentation/issue.png)
 
 **13)Sync both local repositories with the source and documentation folders with the remote repository.**
+Remote GitHub
 ![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/Documentation/doc1.png)
 
 ![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/Documentation/doc2.png)
+
+Local GitHub
 
 ![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/Documentation/local1.png)
 
