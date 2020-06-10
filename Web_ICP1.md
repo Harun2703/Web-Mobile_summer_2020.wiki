@@ -32,7 +32,7 @@
 ![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/Documentation/compare%20pull%20request.png)
 
 **11) Successfully merged a pull request**
-https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/Documentation/pull%20success.png
+![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/Documentation/pull%20success.png)
 
 **12)Create an issue and describe your pull request **
 ![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/Documentation/issue.png)
