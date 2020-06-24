@@ -46,4 +46,6 @@ Firstly I have created a todo app under 'app' module and edited all the HTML,CSS
 
 **Output:**
 
+Open **http://localhost:4200** to see the output.
+
 ![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/ICP-5/Documentation/Output.png)
