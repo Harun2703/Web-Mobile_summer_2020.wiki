@@ -22,9 +22,9 @@ For example, when the mouse hovered on the first image, it should change the con
 
 **HTML:**
 
-![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/ICP-4/Documentation/Question1/hover_code_1.png)
+![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/ICP-4/Documentation/Question1/hover1.png)
 
-![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/ICP-4/Documentation/Question1/hover_code_2.png)
+![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/ICP-4/Documentation/Question1/hover2.png)
 
 **CSS:**
 
@@ -38,13 +38,11 @@ For example, when the mouse hovered on the first image, it should change the con
 
 **Output:**
 
-![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/ICP-4/Documentation/Question1/hover_output.png)
+![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/ICP-4/Documentation/Question1/tom.PNG)
 
-![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/ICP-4/Documentation/Question1/hover-output_2.png)
+![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/ICP-4/Documentation/Question1/jerry.PNG)
 
-![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/ICP-4/Documentation/Question1/hover_output_3.png)
-
-![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/ICP-4/Documentation/Question1/hover_output_4.png)
+![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/ICP-4/Documentation/Question1/tom%20and%20jerry.PNG)
 
 **2.GitHub User Finder:**
 
@@ -76,9 +74,9 @@ Create an app which makes the call to the GitHub API (https://api.github.com/) a
 
 ![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/ICP-4/Documentation/Question2/style_css_4.png)
 
-![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/ICP-4/Documentation/Question2/script.js_1.png)
+![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/ICP-4/Documentation/Question2/script1.png)
 
-![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/ICP-4/Documentation/Question2/script.js_2.png)
+![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/ICP-4/Documentation/Question2/script2.png)
 
 **Jquery:**
 
