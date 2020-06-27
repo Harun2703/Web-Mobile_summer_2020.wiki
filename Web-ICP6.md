@@ -22,7 +22,7 @@ In this ICP we have created an angular application which includes displaying ner
 
 We have used EDAMAM API for displaying recipes and Foursquare API for displaying restaurants which are near by.
 
-For this we have craeted some services and used http client module of angular for get requests.
+For this we have created some services and used http client module of angular for get requests.
 
 **Source Code:**
 
