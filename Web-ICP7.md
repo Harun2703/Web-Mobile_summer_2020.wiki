@@ -16,6 +16,12 @@ As a prerequisite I have installed MongoDB on my local system and downloaded the
 
 Then modified the source code to implement the update and delete functionality of the book from the MongoDB database.
 
+We used the following commands to bring up the application.
+
+1. npm install
+
+2.npm run start
+
 **Source Code:**
 
 ![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/ICP-7/Documentation/1.png)
