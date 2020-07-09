@@ -30,6 +30,8 @@ e.When clicked on 'LOGOUT' button, the screen should navigate to login screen
 
 **Source Code:**
 
+Firstly we have created a project in Androidstudio.By creating a project the build system automatically generates all the necessary graddle build files.Here we can write our scripts to automate our tasks.
+
 LoginPage:
 
 Java:
@@ -58,11 +60,17 @@ XML:
 
 ![](![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/ICP8/documentation/8.jpeg))
 
+Here both Java and xml files are integrated together by calling the corresponding XML file from that particular java files
+
 Android Manifest:
 
 ![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/ICP8/documentation/9.jpeg)
 
+Here we are integrating two java classes logout.java and Mainactivity.java so while running the app it calls both of the java classes.
+
 **Output:**
+
+These are the corresponding output screenshots
 
 ![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/ICP8/documentation/13.jpeg)
 
