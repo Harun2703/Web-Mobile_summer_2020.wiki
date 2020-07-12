@@ -1,16 +1,16 @@
-Name: Harun Sai Kumar
+**Name: Harun Sai Kumar**
 
-ClassID: 16
+**ClassID: 16**
 
 Developing food ordering applications for android
 
-Lesson Overview:
+**Lesson Overview:**
 
 In this lesson, we discussed about some basics of Android by working on layouts, views, and intents thereby getting familiarized with the management system. Some elements of Java language are also revisited through ICP.
 
 **InClassProgramming :**
 
-My Pizza: Pizza ordering app
+**My Pizza: **Pizza ordering app
 
 1.Understanding the starter code given for ordering coffee and make a simple mobile application to order a pizza with the following requirements. 
 
@@ -30,7 +30,7 @@ Note:Use Image, Button, Spinner, Checkbox, Radio Views and Relative/Linear Layou
 
 In this application we have used relative layout.
 
-SourceCode:
+**SourceCode:**
 
 ![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/Mobile-2/Documentation/1.png)
 
@@ -90,7 +90,7 @@ SourceCode:
 
 ![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/Mobile-2/Documentation/29.png)
 
-Output:
+**Output:**
 
 ![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/Mobile-2/Documentation/output1.png)
 
