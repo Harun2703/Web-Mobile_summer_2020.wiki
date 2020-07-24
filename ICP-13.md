@@ -82,7 +82,7 @@ All these are implemented in Java code and the speaker recognised with other wor
 
 ![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/Mobile-6/Documentation/9.png)
 
-![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/Mobile-6/Documentation/10.png)
+![](https://github.com/Harun2703/Web-Mobile_summer_2020/blob/master/Mobile-6/Documentation/10.jpeg)
 
 
 
